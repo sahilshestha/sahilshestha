@@ -4,7 +4,7 @@
 
 ### 🎓 BCA Student &nbsp;|&nbsp; 💻 Aspiring Software Developer
 
-*Learning, building and improving one project at a time.*
+*Curious mind. Consistent effort. Continuous growth.*
 
 </div>
 
@@ -12,11 +12,12 @@
 
 ## 👋 About Me
 
-I’m a Bachelor of Computer Applications student interested in **software and web development**. I enjoy solving problems and turning ideas into useful applications and games.
+I’m a hardworking **Bachelor of Computer Applications (BCA)** student with a strong curiosity for technology. I like taking an idea, working through the challenges and shaping it into something people can use.
 
-- 🔭 **Building:** web applications and games
-- 🌱 **Learning:** Java, JavaScript and data structures
-- 🤝 **Open to:** internships and team projects
+- 🔭 **What I build:** web applications, games and management systems
+- 🌱 **What I’m learning:** Python, Java and JavaScript
+- 💡 **What drives me:** exploring new languages, fresh ideas and better ways to solve problems
+- 🤝 **What I’m looking for:** internships and collaborative projects where I can contribute and grow
 
 ---
 
