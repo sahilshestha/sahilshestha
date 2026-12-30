@@ -4,7 +4,7 @@
 
 ### 🎓 BCA Student &nbsp;|&nbsp; 💻 Aspiring Software Developer
 
-*Curious mind. Consistent effort. Continuous growth.*
+*Always learning, always improving.*
 
 </div>
 
